@@ -44,12 +44,12 @@ Related governance:
 
 ## Before Completion
 
-Run the validation commands defined by the issue and project overlay. Common commands include:
+Run the validation commands defined by the issue and project overlay. Each overlay
+defines its own commands — for example:
 
 ```text
-npm run typecheck
-npm run test
-npm run build
+# Node.js:  npm run typecheck && npm run test && npm run build
+# Go:       go vet ./... && go test ./... && go build ./...
 ```
 
 Run integration or end-to-end tests when persistence, infrastructure, external integrations, migrations, or complete workflows are affected.

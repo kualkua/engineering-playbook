@@ -32,14 +32,12 @@ unless acceptance criteria explicitly require it.
 
 ## Dependency Rules
 
-AI agents must not introduce:
+AI agents must not introduce new frameworks, ORMs, DI containers, or infrastructure
+dependencies (message brokers, databases, external services) that are not already
+sanctioned by the project's overlay or an ADR — unless the issue explicitly requests it.
 
-- NestJS
-- Prisma
-- TypeORM
-- dependency injection containers
-
-unless explicitly requested.
+Stack-specific "do not introduce" lists live in the project overlay. For example, the
+[NestJS overlay](../overlays/nestjs-service.md) names the ORM and DI tooling in use.
 
 ## Testing Rules
 
